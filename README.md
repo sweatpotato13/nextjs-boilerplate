@@ -93,13 +93,13 @@ pnpm lint
 pnpm typecheck
 pnpm test:coverage --runInBand
 pnpm build
-pnpm audit
+pnpm audit --prod
 ```
 
 `pnpm typecheck` generates Next.js types before running TypeScript, so it also
-works on a fresh checkout without a prior build. CI runs lint, typecheck,
-coverage, and build on each supported Node line for pull requests and pushes
-to `main`. CI selects the latest release within each supported range, caches
+works on a fresh checkout without a prior build. CI runs a production
+dependency audit, lint, typecheck, coverage, and build on each supported Node
+line for pull requests and pushes to `main`. CI selects the latest release within each supported range, caches
 the pnpm store, and cancels superseded runs for the same pull request or branch.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
