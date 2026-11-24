@@ -67,7 +67,7 @@
 
 - Node.js `^22.23.4`, `^24.22.1`, or `^26.12.1`. These floors include the [October 2026 security releases](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases).
 - `.nvmrc` pins Node 26.12.1 for local development.
-- pnpm 11.15.1, pinned in `package.json`.
+- pnpm 12.25.1, pinned in `package.json`.
 
 Jest uses Node's built-in TypeScript support to load its configuration.
 
